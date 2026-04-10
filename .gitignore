@@ -1,0 +1,10 @@
+.env
+.CODEBASE_GUIDE.md
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.pytest_cache/
+*.egg-info/
+dist/
+.DS_Store
